@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+target-version = "py312"
+cache-dir = ".runtime/cache/ruff"
+line-length = 120
+
+[lint]
+select = ["E4", "E7", "E9", "F"]

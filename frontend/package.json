@@ -1,0 +1,49 @@
+{
+  "name": "opentrading-frontend",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "test": "node ../scripts/test_frontend.mjs",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "build:public": "npm run typecheck && vite build --mode public",
+    "preview": "vite preview",
+    "postinstall": "node scripts/patch-pinets.mjs && node scripts/patch-vela.mjs && node scripts/pine-editor-catalog.mjs"
+  },
+  "dependencies": {
+    "@heroicons/vue": "^2.2.0",
+    "@luxalgo/vela": "0.7.6",
+    "@luxalgo/vela-pinets": "0.2.12",
+    "@tabler/icons-vue": "3.52.0",
+    "autoprefixer": "^10.4.23",
+    "axios": "^1.13.2",
+    "chart.js": "^4.5.1",
+    "chartjs-adapter-date-fns": "^3.0.0",
+    "chartjs-plugin-annotation": "^3.1.0",
+    "date-fns": "^4.1.0",
+    "dompurify": "^3.4.8",
+    "echarts": "^6.0.0",
+    "lightweight-charts": "^5.1.0",
+    "marked": "^14.0.0",
+    "monaco-editor": "0.58.0",
+    "pinets": "0.9.34",
+    "pinia": "^3.0.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19",
+    "vue": "^3.5.24",
+    "vue-echarts": "^8.0.1",
+    "vue-i18n": "^11.4.6",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4",
+    "vue-tsc": "3.3.11"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "opentrading",
+  "version": "2.0.0",
+  "description": "Market research, charting, and Pine strategy testing.",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "sync:contracts": "node scripts/run_backend_python.mjs -m scripts.generate_frontend_contracts",
+    "build:frontend": "npm run sync:contracts && npm --prefix frontend run build",
+    "build:public": "npm run sync:contracts && npm --prefix frontend run build:public",
+    "test": "node scripts/run_backend_python.mjs -m pytest",
+    "test:backend": "node scripts/run_backend_python.mjs -m pytest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CheshireMew/OpenTrading.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/CheshireMew/OpenTrading/issues"
+  },
+  "homepage": "https://github.com/CheshireMew/OpenTrading#readme"
+}
